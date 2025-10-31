@@ -41,3 +41,4 @@ Mini tools for daily workflow automation, file management, and data handling.
 
 ## 📫 Connect With Me
 - **LinkedIn:** https://www.linkedin.com/in/sahil-chauhan-profile/?trk=opento_sprofile_topcard
+- **Youtube:** https://www.youtube.com/channel/UCzQ2vpOa99V4pAHbheQcWFw
