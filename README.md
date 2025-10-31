@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Sahil Chauhan
 
-🚀 **Python Developer | Backend & Automation Enthusiast | MCA Student | Creator of “The Rule Coder”**
+🚀 **Python Developer | Backend & Automation Enthusiast | MCA Student | Creator of “The Lule Coder”**
 
 ---
 
