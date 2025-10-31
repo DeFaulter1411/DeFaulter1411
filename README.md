@@ -1,16 +1,43 @@
-## Hi there 👋
+# 👋 Hi, I'm Sahil Chauhan
 
-<!--
-**DeFaulter1411/DeFaulter1411** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 **Python Developer | Backend & Automation Enthusiast | MCA Student | Creator of “The Rule Coder”**
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 About Me
+I’m a passionate Python developer who loves building automation tools, backend systems, and creative digital solutions.  
+Currently pursuing my MCA and working on real-world projects that combine simplicity and smart design.
+
+---
+
+## 🛠️ Tech Stack
+- **Languages:** Python, HTML, CSS, SQL  
+- **Frameworks:** FastAPI (Learning), Flask  
+- **Libraries:** Pandas, NumPy, pyotp, Matplotlib  
+- **Tools:** Git, VS Code, Google Sheets API, Excel Automation  
+- **Platforms:** Windows, Google Cloud (Basic)
+
+---
+
+## 🚀 Projects
+
+### 🔹 Login & Registration System (with pyotp)
+Secure OTP-based login and registration form using Python and Google Sheets API.
+
+### 🔹 10 Simple Python Projects for Beginners
+An eBook and code collection built to help beginners learn Python practically.
+
+### 🔹 Automation Scripts
+Mini tools for daily workflow automation, file management, and data handling.
+
+---
+
+## 🌱 Currently Learning
+- FastAPI for backend development  
+- Advanced Python concepts  
+- Building production-ready automation tools  
+
+---
+
+## 📫 Connect With Me
+- **LinkedIn:** https://www.linkedin.com/in/sahil-chauhan-profile/?trk=opento_sprofile_topcard
